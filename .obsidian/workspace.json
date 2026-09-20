@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "picoctf/web-exploitation/easy/IntroToBurp/README.md",
+                "file": "picoctf/web-exploitation/easy/SSTI1/README.md",
                 "mode": "source",
                 "source": false
               },
@@ -190,18 +190,17 @@
   },
   "active": "1ba2b28b98316874",
   "lastOpenFiles": [
+    "picoctf/web-exploitation/easy/IntroToBurp/README.md",
     "picoctf/web-exploitation/easy/IntroToBurp/assets/Pasted image 20260921055750.png",
     "picoctf/web-exploitation/easy/IntroToBurp/assets/Pasted image 20260921055046.png",
     "picoctf/web-exploitation/easy/IntroToBurp/assets/Pasted image 20260921055005.png",
     "picoctf/web-exploitation/easy/IntroToBurp/assets/Pasted image 20260921054141.png",
     "picoctf/web-exploitation/easy/IntroToBurp/assets/Pasted image 20260921054124.png",
     "picoctf/web-exploitation/easy/IntroToBurp/assets/Pasted image 20260921053737.png",
-    "picoctf/web-exploitation/easy/IntroToBurp/README.md",
     "picoctf/web-exploitation/easy/IntroToBurp/assets/Pasted image 20260921053630.png",
     "picoctf/web-exploitation/easy/IntroToBurp/assets/Pasted image 20260921053600.png",
     "picoctf/web-exploitation/easy/IntroToBurp/assets/Pasted image 20260921053530.png",
     "picoctf/web-exploitation/easy/IntroToBurp/assets/Pasted image 20260921052740.png",
-    "picoctf/web-exploitation/easy/IntroToBurp/assets/Pasted image 20260921053301.png",
     "picoctf/web-exploitation/easy/cookie_monster_secret_recipe/README.md",
     "picoctf/web-exploitation/easy/n0s4n1ty_1/README.md",
     "picoctf/web-exploitation/easy/SSTI1/README.md",
